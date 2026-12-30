@@ -10,6 +10,7 @@ i18n
   .use(initReactI18next)
   .init({
     fallbackLng: 'lt',
+    load: 'languageOnly',
     debug: false,
     react: {
       useSuspense: false,
